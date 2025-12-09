@@ -1,0 +1,6 @@
+1. python -m venv virtualenv
+2. .\virtualenv\Scripts\Activate
+3. pip install -r requirements.txt
+4. python manage.py migrate
+5. pytho n manage.py runserver 
+7. Final
